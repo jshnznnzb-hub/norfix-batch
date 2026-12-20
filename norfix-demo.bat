@@ -4,7 +4,7 @@ rem NORFIX demo app - console menu: license login, user login, register, session
 rem Requires Windows 10+ (curl.exe ships with the OS).
 
 rem --- fill these in from your NORFIX dashboard (Apps -> your app) -------------
-set "BASE_URL=http://127.0.0.1:8090"
+set "BASE_URL=https://ahanov.net"
 set "APP_NAME=DemoApp"
 set "OWNER_ID=YOUR_OWNER_ID"
 set "SECRET=YOUR_APP_SECRET"
